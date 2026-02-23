@@ -3,11 +3,11 @@
 
 // Grid de las 3 imágenes superiores
 .hero-grid {
-    display: flex; 
+    display: flex;
     gap: $spacing-sm;
     padding: $spacing-md;
     justify-content: center;
-    height: 400px; 
+    height: 400px;
 
     @include mobile {
         flex-direction: column;
@@ -35,15 +35,16 @@
         }
     }
 }
+
 .featured-image {
     padding: 0 $spacing-md $spacing-lg;
     display: flex;
     justify-content: center;
 
     img {
-        max-width: 900px; 
+        max-width: 900px;
         width: 100%;
         height: auto;
-        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
     }
 }

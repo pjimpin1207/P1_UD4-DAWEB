@@ -1,0 +1,28 @@
+@import '../base/variables';
+
+.quality-info {
+    padding: 60px 20px;
+    background-color: #fff;
+    text-align: center;
+    margin: 40px 0;
+    border-top: 2px solid $color-primary;
+    border-bottom: 2px solid $color-primary;
+
+    .quality-content {
+        max-width: 800px;
+        margin: 0 auto;
+
+        h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #333;
+            text-transform: uppercase;
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #666;
+        }
+    }
+}
