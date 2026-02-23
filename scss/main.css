@@ -16,7 +16,7 @@ img {
 }
 
 .main-header {
-  background-color: #9BE35C;
+  background-color: #3b82f6;
   padding: 20px;
   display: flex;
   justify-content: center;
@@ -38,7 +38,7 @@ img {
 
 .main-nav {
   background-color: black;
-  color: #9BE35C;
+  color: #3b82f6;
 }
 .main-nav ul {
   display: flex;
@@ -56,7 +56,7 @@ img {
   cursor: pointer;
   text-transform: capitalize;
   font-size: 0.875rem;
-  color: #9BE35C;
+  color: #3b82f6;
 }
 .main-nav ul li:hover {
   color: white;
@@ -64,7 +64,7 @@ img {
 .main-nav ul li::after {
   content: " ▼";
   font-size: 0.7em;
-  color: #9BE35C;
+  color: #3b82f6;
 }
 
 .hero-grid {
@@ -112,7 +112,7 @@ img {
 }
 
 .main-footer {
-  background-color: #aae073;
+  background-color: #93c5fd;
   padding: 40px;
   display: flex;
   justify-content: center;
@@ -129,7 +129,7 @@ img {
 }
 
 .section-title {
-  background-color: #aae073;
+  background-color: #93c5fd;
   text-align: center;
   padding: 10px;
   margin: 40px 0;
@@ -169,7 +169,7 @@ img {
   transform: translateX(-50%);
   width: 60px;
   height: 3px;
-  background-color: #9BE35C;
+  background-color: #3b82f6;
 }
 .about-us .about-content p {
   font-size: 1.2rem;
@@ -177,7 +177,7 @@ img {
   color: #444;
 }
 .about-us .about-content p strong {
-  color: #9BE35C;
+  color: #3b82f6;
 }
 
 .quality-info {
@@ -185,8 +185,8 @@ img {
   background-color: #fff;
   text-align: center;
   margin: 40px 0;
-  border-top: 2px solid #9BE35C;
-  border-bottom: 2px solid #9BE35C;
+  border-top: 2px solid #3b82f6;
+  border-bottom: 2px solid #3b82f6;
 }
 .quality-info .quality-content {
   max-width: 800px;
@@ -222,7 +222,7 @@ img {
 }
 
 .info-card {
-  background-color: #aae073;
+  background-color: #93c5fd;
   border-radius: 10px;
   overflow: hidden;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
@@ -230,7 +230,7 @@ img {
 }
 
 .info-card .card-header {
-  background-color: rgb(144.649122807, 214.7543859649, 73.2456140351);
+  background-color: rgb(96.9272727273, 170.1090909091, 252.0727272727);
   padding: 20px;
   text-align: center;
 }
@@ -355,7 +355,7 @@ img {
   margin-top: 40px;
   padding: 20px;
   background-color: black;
-  color: #9BE35C;
+  color: #3b82f6;
   border: none;
   border-radius: 5px;
   font-weight: bold;
@@ -387,7 +387,7 @@ img {
 }
 
 .cart-items-section .section-header {
-  background-color: rgb(128.2984293194, 219.5235602094, 48.4764397906);
+  background-color: rgb(11.1512195122, 99.1219512195, 242.8487804878);
   padding: 10px;
   text-align: center;
   border: 1px solid black;
@@ -401,7 +401,7 @@ img {
 .cart-items-section .cart-table {
   width: 100%;
   border-collapse: collapse;
-  background-color: #9BE35C;
+  background-color: #3b82f6;
   border: 1px solid black;
 }
 .cart-items-section .cart-table th {
@@ -434,7 +434,7 @@ img {
 }
 .cart-items-section .cart-table tfoot {
   font-weight: bold;
-  background-color: rgb(141.6492146597, 223.2617801047, 70.2382198953);
+  background-color: rgb(34.6195121951, 114.4512195122, 244.8804878049);
 }
 .cart-items-section .cart-table tfoot td {
   border-bottom: none;
@@ -463,11 +463,11 @@ img {
   margin-left: 10px;
 }
 .cart-summary-section .payment-box {
-  background-color: rgb(141.6492146597, 223.2617801047, 70.2382198953);
+  background-color: rgb(34.6195121951, 114.4512195122, 244.8804878049);
   margin-bottom: 40px;
 }
 .cart-summary-section .payment-box .payment-header {
-  background-color: rgb(115.5366492147, 206.9502617801, 35.5497382199);
+  background-color: rgb(10.0317073171, 89.1707317073, 218.4682926829);
   padding: 10px;
   text-align: center;
 }
@@ -512,10 +512,10 @@ img {
   opacity: 0.8;
 }
 .cart-summary-section .cart-actions .btn-cart.secondary {
-  background-color: rgb(115.5366492147, 206.9502617801, 35.5497382199);
+  background-color: rgb(10.0317073171, 89.1707317073, 218.4682926829);
   color: #333;
 }
 .cart-summary-section .cart-actions .btn-cart.primary {
-  background-color: rgb(115.5366492147, 206.9502617801, 35.5497382199);
+  background-color: rgb(10.0317073171, 89.1707317073, 218.4682926829);
   color: #333;
 }/*# sourceMappingURL=main.css.map */

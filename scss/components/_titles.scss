@@ -1,7 +1,7 @@
 @use '../base/variables';
 
 .section-title {
-    background-color: #aae073;
+    background-color: $color-header;
     text-align: center;
     padding: $spacing-sm;
     margin: $spacing-lg 0;
