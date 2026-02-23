@@ -1,0 +1,44 @@
+@import '../base/variables';
+
+.about-us {
+    padding: 80px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+    margin: 40px 0;
+
+    .about-content {
+        max-width: 900px;
+        margin: 0 auto;
+
+        h3 {
+            font-size: 2.25rem;
+            margin-bottom: 25px;
+            color: $color-secondary;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            display: inline-block;
+
+            &::after {
+                content: '';
+                position: absolute;
+                bottom: -10px;
+                left: 50%;
+                transform: translateX(-50%);
+                width: 60px;
+                height: 3px;
+                background-color: $color-primary;
+            }
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #444;
+
+            strong {
+                color: $color-primary;
+            }
+        }
+    }
+}
